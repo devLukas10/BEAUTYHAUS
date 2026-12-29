@@ -88,3 +88,10 @@ O fluxo atual é uma demonstração de interface executada no navegador. A confi
 ## Licença e imagens
 
 Este repositório não inclui atualmente um ficheiro `LICENSE`. Tornar o repositório público não define, por si só, uma licença de reutilização. Escolha e adicione uma licença antes de convidar terceiros a reutilizar o código. Confirme também os direitos de uso das imagens antes de publicar ou redistribuir o projeto.
+
+
+
+```
+Try demo
+Beautyhaus : [https://beautyhaus-woad.vercel.app/]
+```
